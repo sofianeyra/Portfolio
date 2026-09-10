@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sofia Neyra | Front End Developer",
-  description: "Portfolio bilingüe de Sofia Neyra, Front End Developer.",
+  title: "Sofia Neyra | Front-end Developer",
+  description: "Portfolio bilingüe de Sofia Neyra, Front-end Developer.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
